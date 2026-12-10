@@ -1,0 +1,327 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080606;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+        url("./img/1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #e5dddd;
+    font-family: Georgia, serif;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 25px;
+}
+
+.logo {
+    color: #a52b2b;
+    font-size: 30px;
+}
+
+/* DOOR MENU */
+
+.door-menu {
+    width: 260px;
+    height: 390px;
+    margin: 35px auto;
+    position: relative;
+    background-color: #100b09;
+    border: 12px solid #543522;
+    outline: 3px solid #92704c;
+    text-align: center;
+}
+
+.door-links {
+    padding-top: 55px;
+}
+
+.door-links a {
+    display: block;
+    color: #e2c5a5;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 17px;
+    border-bottom: 1px solid #493126;
+    transition: 0.4s;
+}
+
+.door-links a:hover {
+    background-color: #641c1c;
+    color: white;
+}
+
+.door-face {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #392316;
+    background-image:
+        linear-gradient(rgba(20,8,3,0.35), rgba(20,8,3,0.65)),
+        url("images/door.jpg");
+    background-size: cover;
+    background-position: center;
+    border: 5px solid #8a623e;
+    transition: width 1.2s ease;
+    overflow: hidden;
+}
+
+.door-face h2 {
+    color: #e4c29a;
+    margin-top: 130px;
+    font-size: 25px;
+}
+
+.door-handle {
+    width: 15px;
+    height: 15px;
+    background-color: #c39a55;
+    border-radius: 50%;
+    position: absolute;
+    right: 15px;
+    top: 190px;
+}
+
+.door-menu:hover .door-face {
+    width: 0;
+}
+
+/* MAIN */
+
+main {
+    min-height: 145vh;
+    padding: 35px 7%;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: rgba(0,0,0,0.55);
+    border: 1px solid #512323;
+    margin-bottom: 55px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #a82d2d;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px #650000;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 2;
+}
+
+/* TITLES */
+
+.section-title {
+    text-align: center;
+    color: #b73535;
+    font-size: 32px;
+    margin: 45px 0 30px;
+}
+
+/* FEATURED CHARACTER */
+
+.character-feature {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    background-color: rgba(15,10,9,0.95);
+    border: 2px solid #57302a;
+    padding: 25px;
+    margin: 35px 0;
+    transition: 0.5s;
+}
+
+.character-feature:hover {
+    border-color: #a52b2b;
+    box-shadow: 0 0 25px rgba(130,0,0,0.4);
+}
+
+.character-feature img {
+    width: 100%;
+    height: 380px;
+    border: 2px solid #70402f;
+}
+
+.character-info {
+    padding: 25px;
+}
+
+.character-info h2 {
+    color: #c18b71;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.character-info p {
+    color: #e5dddd;
+    font-size: 17px;
+    line-height: 2.2;
+    margin-bottom: 20px;
+}
+
+/* CHARACTER CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 35px 0;
+}
+
+.card {
+    background-color: rgba(12,9,8,0.95);
+    border: 1px solid #65322c;
+    padding: 18px;
+    text-align: center;
+    margin: 12px;
+    transition: 0.5s;
+}
+
+.card:hover {
+    background-color: #321514;
+    border-color: #a52b2b;
+    box-shadow: 0 0 20px #650000;
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    display: block;
+    margin-bottom: 18px;
+    transition: 0.5s;
+}
+
+.card:hover img {
+    filter: brightness(65%);
+}
+
+.card h3 {
+    color: #c34a4a;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.8;
+    color: #c5b5ad;
+}
+
+/* DARK SECTION */
+
+.dark-section {
+    text-align: center;
+    background-color: rgba(15,5,5,0.9);
+    border: 1px solid #642525;
+    padding: 65px 20px;
+    margin-top: 60px;
+}
+
+.dark-section h2 {
+    color: #b73535;
+    font-size: 30px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px #700000;
+}
+
+.dark-section p {
+    line-height: 2.2;
+    font-size: 18px;
+}
+
+/* ANIMATION */
+.hero,
+.character-feature,
+.card,
+.dark-section {
+    animation: horrorAppear 1.5s ease;
+}
+
+@keyframes horrorAppear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #0a0707;
+    border-top: 2px solid #642525;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    color: #b12c2c;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #a99990;
+    line-height: 2;
+}
+
+footer a {
+    display: inline-block;
+    color: #c9a88b;
+    text-decoration: none;
+    padding: 12px;
+}
+
+footer a:hover {
+    color: #b93636;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .character-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .character-feature img {
+        height: 300px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+}
